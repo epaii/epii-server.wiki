@@ -10,7 +10,7 @@
 
 
 ## 解决了什么问题？
-想不说怎么安装，先看看你是否需要本应用。
+先不说怎么安装，先看看你是否需要本应用。
 
 ## 1、本地多个网站，域名自动生成。
 
@@ -276,11 +276,11 @@ app12[DB_PWD] = password2
 
 #### gitee仓库
 ```php
-https://gitee.com/epii/epii-web
+https://gitee.com/epii/epii-server
 ```
-#### github仓库
+#### github仓库首页
 ```php
-https://gitee.com/epii/epii-web
+https://github.com/epaii/epii-server
 ```
 
 下载或clone到本地后，
